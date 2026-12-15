@@ -3,3 +3,5 @@
 target/
 *.iml
 anypoint-pom.xml
+/.flattened-pom.xml
+docs/
