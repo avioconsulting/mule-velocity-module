@@ -39,11 +39,11 @@
 
   <dependencyManagement>
     <dependencies>
-      <!-- Align Velocity's transitive Commons Lang with Mule 4.6.5. -->
+      <!-- Velocity 2.5 requires Commons Lang APIs not present in Mule 4.6.5's 3.12.0. -->
       <dependency>
         <groupId>org.apache.commons</groupId>
         <artifactId>commons-lang3</artifactId>
-        <version>3.12.0</version>
+        <version>3.20.0</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
