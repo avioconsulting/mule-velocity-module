@@ -15,4 +15,12 @@
             </velocity-template:substitution-values>
         </velocity-template:process-template>
     </flow>
+
+    <flow name="template-method-test">
+        <velocity-template:process-template templateString='Hello $name.toUpperCase()' logTag="TEST TAG">
+            <velocity-template:substitution-values>
+                <velocity-template:substitution-value key="name" value="alice" />
+            </velocity-template:substitution-values>
+        </velocity-template:process-template>
+    </flow>
 </mule>
