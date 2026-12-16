@@ -22,4 +22,10 @@ public class MuleVelocityModuleOperationsTestCase extends MuleArtifactFunctional
     String payloadValue = ((String) flowRunner("template-test").run().getMessage().getPayload().getValue());
     assertThat(payloadValue, is("Hi!  This is TEST from the VELOCITY project."));
   }
+
+  @Test
+  public void executeTemplateWithMethodCall() throws Exception {
+    String payloadValue = (String) flowRunner("template-method-test").run().getMessage().getPayload().getValue();
+    assertThat(payloadValue, is("Hello ALICE"));
+  }
 }
